@@ -2,18 +2,18 @@
 
 ## *Modelo Conceptual*
 
-[Enunciado del proyecto](Enunciado)
+* [Enunciado del proyecto](Enunciado)
 
-[Modelo Conceptual](Modelo)
+* [Modelo Conceptual](Modelo)
 
 ## *Análisis*
-[Requerimientos](Requerimientos)
+* [Requerimientos](Requerimientos)
 
-[Historial de Usuario](Historias)
+* [Historial de Usuario](Historias)
 
-[Backlog](Backlog)
+* [Backlog](Backlog)
 
 ## *Diseño UML de la Solución*
 
-[Diseño UML de la Solución](Diseño)
+* [Diseño UML de la Solución](Diseño)
 
