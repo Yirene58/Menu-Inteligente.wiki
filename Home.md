@@ -4,5 +4,11 @@ Menú Inteligente es una aplicación móvil que utiliza Inteligencia Artificial 
 
 Además, el sistema identifica los ingredientes faltantes para completar una receta y sugiere establecimientos cercanos donde pueden adquirirse. Con ello, busca optimizar el aprovechamiento de los alimentos, reducir el desperdicio y mejorar la experiencia de planificación y compra de los usuarios.
 
-|-|-|-| |Integrantes|Correo|Rol| |Irene Carrillo|ycarrillo@ucentral.edu.co|Desarrolladora| |Juan Cruz|jcruzs@ucentral.edu.co|Desarrollador| |Sebastian Gomez|jgomezh6@ucentrl.edu.co|Desarrollador|
+
+| Integrantes | Correo | Rol |
+|---|---|---|
+| Irene Carrillo | ycarrillo@ucentral.edu.co | Desarrolladora |
+| Juan Cruz | jcruzs@ucentral.edu.co | Desarrollador |
+| Sebastian Gomez | jgomezh6@ucentrl.edu.co | Desarrollador |
+
 
