@@ -1,6 +1,6 @@
 **Daily 1. Fecha 21/09/2026**
 
-Asistentes - <(Developers) Sebastian Gomez, Irene Carrillo, David Cruz>
+Asistentes - <*(Developers) Sebastian Gomez, Irene Carrillo, David Cruz*>
 
 |HU|Development 1| ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
 |:--:|:--:|:--:|:--:|:--:|
