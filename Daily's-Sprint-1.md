@@ -1,4 +1,4 @@
-Daily 1. Fecha 21/09/2026 
+*Daily 1. Fecha 21/09/2026*
 
 Asistentes - <(Developers) Sebastian Gomez, Irene Carrillo, David Cruz>
 
