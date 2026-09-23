@@ -4,7 +4,7 @@ Asistentes - <*(Developers) Sebastian Gomez, Irene Carrillo, David Cruz*>
 
 |HU|Development 2| ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
 |:--:|:--:|:--:|:--:|:--:|
-|HU11|Sebastian Gomez | Empece con el desarrollo del backend creando los endpoints para la creacion, modificacion, busqueda y eliminacion (Inactivacion) de los alimentos junto con la base de datos | Aun tengo errores en la ejecución de Flutter por ello aun no se ha desarrollado parte Frontend | Seguir buscando soluciones en documentación y videos|
+|HU11|Sebastian Gomez | Empece con el desarrollo del backend creando los endpoints para la creacion, modificacion, busqueda y eliminacion (Inactivacion) de los alimentos, junto con la creacion de las tablas Alimentos y Categorias_Alimentos en la base de datos | Aun tengo errores en la ejecución de Flutter por ello aun no se ha desarrollado parte Frontend | Seguir buscando soluciones en documentación y videos|
 
 
 
