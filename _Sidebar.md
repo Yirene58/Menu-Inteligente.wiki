@@ -4,8 +4,6 @@
 
 * [Enunciado del proyecto](Enunciado)
 
-* [Modelo Conceptual](Modelo)
-
 ## *Análisis*
 * [Requerimientos](Requerimientos)
 
