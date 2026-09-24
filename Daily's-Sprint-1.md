@@ -5,8 +5,8 @@ Asistentes - <*(Developers) Sebastian Gomez, Irene Carrillo, David Cruz*>
 |HU|Development 2| ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
 |:--:|:--:|:--:|:--:|:--:|
 |HU11|Sebastian Gomez | Empece con el desarrollo del backend creando los endpoints para la creacion, modificacion, busqueda y eliminacion (Inactivacion) de los alimentos, junto con la creacion de las tablas Alimentos y Categorias_Alimentos en la base de datos | Aun tengo errores en la ejecución de Flutter por ello aun no se ha desarrollado parte Frontend | Seguir buscando soluciones en documentación y videos|
-
-HU21|Irene Carrillo | Se elimino la opcion de recuperación de contraseña para el ingreso a la plataforma y no utilizar codigo OTP, adicionamente se arreglo la visualizaciónde creacion de cuenta, ya que estaba saturada de información visualmente| Ninguno | Empezar a programar mi HU|
+|HU21|Irene Carrillo | Se elimino la opcion de recuperación de contraseña para el ingreso a la plataforma y no utilizar codigo OTP, adicionamente se arreglo la visualizaciónde creacion de cuenta, ya que estaba saturada de información visualmente| Ninguno | Empezar a programar mi HU|
+|HU01|David Cruz| Se empezó con la creación del frontend del modulo de análisis de imagen, se implemento el API de Gemini en el Backend|Hubo varios errores a la hora de correr el programa pero ya se solucionaron, ademas, aunque se implento el API, aun no se ha conseguido hacer que funcione|Ver videos de como hacer funcionar el API de gemini para el analisis de imagen|
 
 
 
