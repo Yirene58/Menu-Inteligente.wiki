@@ -1,3 +1,13 @@
+**Daily 3. Fecha 26/09/2026**
+
+Asistentes - <*(Developers) Sebastian Gomez, Irene Carrillo, David Cruz*>
+
+|HU|Development 3| ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
+|:--:|:--:|:--:|:--:|:--:|
+|HU01|David Cruz|El Frontend y el Backend ya están hechos, se logro el análisis de imagen con una el nombre del producto, la categoría y una pequeña descripción por medio de la API de gemini|La API de Gemini fio error de compatibilidad porque se estaba usando la versión 1.5, se cambio a la versión 3.8 y dejo de dar este error|Para el proximo Daily se implementaran los test y se espera poder subir el codigo a GIT|
+
+
+
 **Daily 2. Fecha 23/09/2026**
 
 Asistentes - <*(Developers) Sebastian Gomez, Irene Carrillo, David Cruz*>
