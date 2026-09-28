@@ -1,3 +1,11 @@
+**Daily 4. Fecha 28/09/2026**
+
+Asistentes - <*(Developers) Sebastian Gomez, Irene Carrillo, David Cruz*>
+
+|HU|Development 3| ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
+|HU11|Sebastian Gomez | Se realizo el frontend para agregar de manera manual el producto | Faltan realizar las pruebas unitarias para ver que este acorde a lo solicitado por el backend | Hacer las pruebas unitarias |
+
+
 **Daily 3. Fecha 26/09/2026**
 
 Asistentes - <*(Developers) Sebastian Gomez, Irene Carrillo, David Cruz*>
