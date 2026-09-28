@@ -5,6 +5,7 @@ Asistentes - <*(Developers) Sebastian Gomez, Irene Carrillo, David Cruz*>
 |HU|Development 4| ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
 |:--:|:--:|:--:|:--:|:--:|
 |HU11|Sebastian Gomez | Se realizo el frontend para agregar de manera manual el producto | Faltan realizar las pruebas unitarias para ver que este acorde a lo solicitado por el backend | Hacer las pruebas unitarias |
+|HU01|Juan David Cruz | Se realizaron las pruebas unitarias y se integro su codigo, ademas, se subio el codigo en su respectiva rama | No hubo ningun error | Esperar a ver la clasificación de las siguientes historias de usuarios para empezar a hacer su respectivo codigo |
 
 
 **Daily 3. Fecha 26/09/2026**
