@@ -6,6 +6,7 @@ Asistentes - <*(Developers) Sebastian Gomez, Irene Carrillo, David Cruz*>
 |:--:|:--:|:--:|:--:|:--:|
 |HU11|Sebastian Gomez | Se realizo el frontend para agregar de manera manual el producto | Faltan realizar las pruebas unitarias para ver que este acorde a lo solicitado por el backend | Hacer las pruebas unitarias |
 |HU01|Juan David Cruz | Se realizaron las pruebas unitarias y se integro su codigo, ademas, se subio el codigo en su respectiva rama | No hubo ningun error | Esperar a ver la clasificación de las siguientes historias de usuarios para empezar a hacer su respectivo codigo |
+|HU21| Irene Carrillo | Se realizo la conexón del frontend con el endpoint en su respectiva pagina |No tengo ningun bloqueante | Arreglar la interfaz ya que se ve demasiado  plana |
 
 
 **Daily 3. Fecha 26/09/2026**
@@ -16,7 +17,7 @@ Asistentes - <*(Developers) Sebastian Gomez, Irene Carrillo, David Cruz*>
 |:--:|:--:|:--:|:--:|:--:|
 |HU01|David Cruz|El Frontend y el Backend ya están hechos, se logro el análisis de imagen con una el nombre del producto, la categoría y una pequeña descripción por medio de la API de gemini|La API de Gemini fio error de compatibilidad porque se estaba usando la versión 1.5, se cambio a la versión 3.8 y dejo de dar este error|Para el proximo Daily se implementaran los test y se espera poder subir el codigo a GIT|
 |HU11| Sebastian Gomez | Se adelanto una parte del frontend de la funcionalidad (en un 30% de total esperado) |En la parte del frontend aun no se termino de configurar el CORS para la implementacion con el backend | Seguir intentando corregir el CORS leyendo documentación |
-|HU21| Irene Carrillo | Se adelanto el endpoint  |En la parte del frontend aun no se termino de configurar el CORS para la implementacion con el backend | Seguir intentando corregir el CORS leyendo documentación |
+|HU21| Irene Carrillo | Se adelanto el endpoint para alamacenar los productos de sugerencias para el usuario |No tengo ningun bloqueante | Conexion del endpoint del backend hacia en frontend |
 
 
 
