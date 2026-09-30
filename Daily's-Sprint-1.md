@@ -5,7 +5,9 @@ Asistentes - <*(Developers) Sebastian Gomez, Irene Carrillo, David Cruz*>
 |HU|Development 4| ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
 |:--:|:--:|:--:|:--:|:--:|
 |HU1|Sebastian Gomez| Se realizaron las pruebas unitarias y paso con exito las funcionalidades | Terminado | Siguiente Sprint| 
-
+|HU|Development 4| ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
+|:--:|:--:|:--:|:--:|:--:|
+|H21|Irene Carrillo| Se termino la parte visual y obtuvo exito en la conexión con su respectivo endpoint, todo funciono correctamente | Terminado | Siguiente Sprint| 
 
 
 **Daily 4. Fecha 28/09/2026**
