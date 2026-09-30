@@ -1,3 +1,13 @@
+**Daily 5. Fecha 30/09/2026**
+
+Asistentes - <*(Developers) Sebastian Gomez, Irene Carrillo, David Cruz*>
+
+|HU|Development 4| ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
+|:--:|:--:|:--:|:--:|:--:|
+|HU1|Sebastian Gomez| Se realizaron las pruebas unitarias y paso con exito las funcionalidades | Terminado | Siguiente Sprint| 
+
+
+
 **Daily 4. Fecha 28/09/2026**
 
 Asistentes - <*(Developers) Sebastian Gomez, Irene Carrillo, David Cruz*>
