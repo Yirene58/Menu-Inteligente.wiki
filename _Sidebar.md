@@ -15,7 +15,7 @@
 
 * [Backlog Spring1](Backlog1)
 
-## *Formatos*
+### Dailys
 
 * [Daily's Sprint 1](Daily's-Sprint-1)
 
