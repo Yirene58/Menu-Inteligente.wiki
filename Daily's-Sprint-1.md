@@ -4,7 +4,8 @@ Asistentes - <*(Developers) Sebastian Gomez, Irene Carrillo, David Cruz*>
 
 |HU|Development 4| ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
 |:--:|:--:|:--:|:--:|:--:|
-|HU1|Sebastian Gomez| Se realizaron las pruebas unitarias y paso con exito las funcionalidades | Terminado | Siguiente Sprint| 
+|HU11|Sebastian Gomez| Se realizaron las pruebas unitarias y paso con exito las funcionalidades | Terminado | Siguiente Sprint| 
+|HU01|David Cruz| Se termino la historias de usuario, la API de GEMINI analiza y describe la imagen correctamente | Terminado | Siguiente Sprint| 
 |H21|Irene Carrillo| Se termino la parte visual y obtuvo exito en la conexión con su respectivo endpoint, todo funciono correctamente | Terminado | Siguiente Sprint| 
 
 
