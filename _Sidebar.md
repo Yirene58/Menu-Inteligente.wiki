@@ -19,7 +19,4 @@
 
 * [Daily's Sprint 1](Daily's-Sprint-1)
 
-## *Diseño UML de la Solución*
-
-* [Diseño UML de la Solución](Diseño)
 
