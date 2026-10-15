@@ -13,10 +13,11 @@
 
 ## *Desarrollo*
 
+### Sprint 1
+
 * [Backlog Spring1](Backlog1)
-
-### Dailys
-
 * [Daily's Sprint 1](Daily's-Sprint-1)
+* [Restrospectiva 1]
+* [Review 1]
 
 
