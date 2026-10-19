@@ -4,7 +4,7 @@ Asistentes - <*(Developers) Sebastian Gomez, Irene Carrillo, David Cruz*>
 
 |HU|Development 2| ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
 |:--:|:--:|:--:|:--:|:--:|
-|HU15|Sebastian Gómez|  | | 
+|HU15|Sebastian Gómez| Se empezo a la implementacion de los filtros en el tipo de dieta que maneja el usuario | Ninguno| Continuar con el desarrollo| 
 |HU02|David Cruz|  |  |  | 
 |HU04|Irene Carrillo|  |  | | 
 
