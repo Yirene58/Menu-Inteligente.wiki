@@ -1,3 +1,14 @@
+**Daily 2. Fecha 19/10/2026**
+
+Asistentes - <*(Developers) Sebastian Gomez, Irene Carrillo, David Cruz*>
+
+|HU|Development 2| ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
+|:--:|:--:|:--:|:--:|:--:|
+|HU15|Sebastian Gómez|  | | 
+|HU02|David Cruz|  |  |  | 
+|HU04|Irene Carrillo|  |  | | 
+
+
 **Daily 1. Fecha 18/10/2026**
 
 Asistentes - <*(Developers) Sebastian Gomez, Irene Carrillo, David Cruz*>
