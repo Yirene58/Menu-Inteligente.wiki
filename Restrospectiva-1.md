@@ -11,9 +11,6 @@
 
 - **Objetivo del Sprint:** Desarrollar las funcionalidades iniciales de análisis de imágenes, gestión de alimentos y sugerencias de almacenamiento.
 - **Historias trabajadas:** HU01, HU11 y HU21.
-- **Puntos de historia comprometidos:** No especificados en los Daily.
-- **Puntos de historia terminados:** No especificados en los Daily.
-- **Velocidad del equipo:** No disponible.
 
 ---
 
