@@ -5,7 +5,7 @@ Asistentes - <*(Developers) Sebastian Gomez, Irene Carrillo, David Cruz*>
 |HU|Development 2| ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
 |:--:|:--:|:--:|:--:|:--:|
 |HU15|Sebastian Gómez| Se empezo a la implementacion de los filtros en el tipo de dieta que maneja el usuario | Ninguno| Continuar con el desarrollo| 
-|HU02|David Cruz|  |  |  | 
+|HU02|David Cruz| Se cambiaron partes del codigo de reconocimiento de imagenes para analizar varios productos de una imagen. Ademas, se creo la pestaña de reconocimiento de alimentos, en donde hay una lista que guarda los productos de la imagen, esto con el fin de borrar datos que quedaron mal guardados | Por el momento el unico bloqueo que hay es con tema de la descripcion de los productos y las cantidades (muchas veces guarda mas de los necesarios) | Corregir el prompt para que deje las descripciones mas pequeñas y ponga solo cantidades que alcance a ver | 
 |HU04|Irene Carrillo|  |  | | 
 
 
