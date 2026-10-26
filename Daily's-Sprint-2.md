@@ -4,7 +4,7 @@ Asistentes - <*(Developers) Sebastian Gomez, Irene Carrillo, David Cruz*>
 
 |HU|Development 3| ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
 |:--:|:--:|:--:|:--:|:--:|
-|[HU15](HU15)|Sebastian Gómez|  |  |  | 
+|[HU15](HU15)|Sebastian Gómez| Habilitar el inventario para la implementacion de los filtros propuestos | Ninguno por ahora | Continuar con el Sprint | 
 |[HU02](HU02)|David Cruz| Se creo una sección donde se puede ver el inventario ingresado tanto manualmente como por escaneo de imagen | creando el código ninguno, pero el servicio de Gemini estaba sobresaturado entonces no se pudo continuar para la creación de la HU03 (por lo que no se podían empezar analizar las imágenes) | Esperar a que el servicio de Gemini deje de estar sobresaturado y empezar con la creación de la HU03 | 
 |[HU04](HU04)|Irene Carrillo|  |  | | 
 
