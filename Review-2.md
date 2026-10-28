@@ -1,4 +1,4 @@
-# Review del Sprint 2
+
 
 **Proyecto:** AquíSis  
 **Período:** 17 de octubre de 2026 – 26 de octubre de 2026  
