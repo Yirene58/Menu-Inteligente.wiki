@@ -22,4 +22,4 @@
 | **HU18** | Gestión y Seguimiento de Compras |  |  |  || |
 | **HU19** | Organización en Calendario Semanal |  |  |  || |
 | **HU20** | Sugerencias Inteligentes y Control de Faltantes |  |  |  || |
-| **HU21** | Sugerencia de almacenamiento, recetas a partir de ingredientes guardados | 5 | X | ycarrillos@ucentral.edu.co || |
+| **HU21** | Sugerencia de almacenamiento, recetas a partir de ingredientes guardados | 5 | X || | ycarrillos@ucentral.edu.co |
