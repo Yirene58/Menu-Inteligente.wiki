@@ -7,7 +7,7 @@
 | **HU03** | Incorporación al Inventario | 10 |  |X| | jcruzs@ucentral.edu.co |
 | **HU04** | Sugerencias Basadas en Inventario | 8 |  |X| | ycarrillos@ucentral.edu.co |
 | **HU05** | Configuración de Parámetros de Recetas |  |  || |  |
-| **HU06** | Detalle de Receta Recomendada |  |  || |  |
+| **HU06** | Detalle de Receta Recomendada |  |  ||X | jgomezh6@ucentral.edu.co |
 | **HU07** | Determinación del Estado de Ingredientes |  |  || |  |
 | **HU08** | Cálculo de Porcentaje de Coincidencia |  |  |  || |
 | **HU09** | Búsqueda de Establecimientos por Geolocalización |  |  || |  |
