@@ -3,9 +3,9 @@
 | ID | Título de la Historia | PHU | Sprint 1| Sprint 2| Sprint 3| Responsable | 
 | :--- | :--- | :--- | :---| :--- | :--- | :----| 
 | **HU01** | Captura y Procesamiento de Imagen | 10 | X | | | jcruzs@ucentral.edu.co |
-| **HU02** | Revisión y Validación de Resultados | 10 | x || | jcruzs@ucentral.edu.co |
-| **HU03** | Incorporación al Inventario | 10 | x || | jcruzs@ucentral.edu.co |
-| **HU04** | Sugerencias Basadas en Inventario | 8 | x || | ycarrillos@ucentral.edu.co |
+| **HU02** | Revisión y Validación de Resultados | 10 | |X| | jcruzs@ucentral.edu.co |
+| **HU03** | Incorporación al Inventario | 10 |  |X| | jcruzs@ucentral.edu.co |
+| **HU04** | Sugerencias Basadas en Inventario | 8 |  |X| | ycarrillos@ucentral.edu.co |
 | **HU05** | Configuración de Parámetros de Recetas |  |  || |  |
 | **HU06** | Detalle de Receta Recomendada |  |  || |  |
 | **HU07** | Determinación del Estado de Ingredientes |  |  || |  |
@@ -16,7 +16,7 @@
 | **HU12** | Sincronización en Tiempo Real |  |  || |  |
 | **HU13** | Generación de Alertas de Vencimiento |  |  || |  |
 | **HU14** | Control de Fechas de Caducidad |  |  |  || |
-| **HU15** | Aplicación y Combinación de Filtros | 7 | x || | jgomezh6@ucentral.edu.co |
+| **HU15** | Aplicación y Combinación de Filtros | 7 |  |X| | jgomezh6@ucentral.edu.co |
 | **HU16** | Búsquedas sin Resultados |  |  |  || |
 | **HU17** | Consolidación de Lista de Compras |  |  |  || |
 | **HU18** | Gestión y Seguimiento de Compras |  |  |  || |
