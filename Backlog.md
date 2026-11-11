@@ -14,7 +14,7 @@
 | **HU10** | Información y Rutas del Establecimiento |  |  || |  |
 | **HU11** | Administración Manual del Inventario | 8 | X || | jgomezh6@ucentral.edu.co |
 | **HU12** | Sincronización en Tiempo Real |  |  || |  |
-| **HU13** | Generación de Alertas de Vencimiento | 8 |  || x | jcruzs@ucentral.edu.co |
+| **HU13** | Generación de Alertas de Vencimiento | 8 |  || X | jcruzs@ucentral.edu.co |
 | **HU14** | Control de Fechas de Caducidad |  |  |  || |
 | **HU15** | Aplicación y Combinación de Filtros | 7 |  |X| | jgomezh6@ucentral.edu.co |
 | **HU16** | Búsquedas sin Resultados |  |  |  || |
